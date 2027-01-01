@@ -1,5 +1,8 @@
 # 코드 너머의 시리즈
 
+**최신 개정 이력** · v1.1.3 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-summary/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%9D%98-%EC%8B%9C%EB%A6%AC%EC%A6%88-v1.1.3.epub)
+
+
 > 세 권의 결을 한 권에
 
 *코드 너머의* 시리즈 세 권을 한 권에 압축한 *요약본*입니다. 약 70쪽 분량. 1시간 30분이면 읽을 수 있게 짰습니다.
@@ -60,6 +63,3 @@
 ## 라이선스
 
 책 본문은 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)(저작자 표시·비영리·동일조건 변경허락)으로 배포한다. EPUB 메타데이터(rights)와 같은 표기다.
-
-
-v1.1.3 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-summary/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%9D%98-%EC%8B%9C%EB%A6%AC%EC%A6%88-v1.1.3.epub)
