@@ -10,7 +10,7 @@
 
 - **웹 버전**: [GitHub Pages에서 읽기](https://ksangki.github.io/beyond-code-summary/)
 - **오프닝 영상**: [60초 모션그래픽](https://ksangki.github.io/beyond-code-summary/media/opening.mp4) · 웹 버전 첫 화면에도 실려 있다
-- **EPUB**: [`코드-너머의-시리즈-v1.1.2.epub`](docs/epub/코드-너머의-시리즈-v1.1.2.epub) 다운로드
+- **EPUB**: [`코드-너머의-시리즈-v1.1.3.epub`](docs/epub/코드-너머의-시리즈-v1.1.3.epub) 다운로드
 - **판 이력**:
   - v1.1.2: 문체 2차 점검(한국어 표현 지침), 101곳 정리, 내용·수치 변경 없음 (2026-11-07)
   - v1.1.1: 문체 점검, AI 문체 패턴 25곳 정리, 내용·수치 변경 없음 (2026-11-01)
@@ -60,3 +60,6 @@
 ## 라이선스
 
 책 본문은 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)(저작자 표시·비영리·동일조건 변경허락)으로 배포한다. EPUB 메타데이터(rights)와 같은 표기다.
+
+
+v1.1.3 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-summary/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%9D%98-%EC%8B%9C%EB%A6%AC%EC%A6%88-v1.1.3.epub)
